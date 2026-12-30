@@ -12,6 +12,15 @@
     <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;700&display=swap" rel="stylesheet">
 
     <style>
+        /* โหลดฟอนต์ TA MaNoTum ตัวทดลองใช้ (.woff2 เท่านั้น) จากไฟล์ใน Repository เดียวกัน */
+        @font-face {
+            font-family: 'TA MaNoTum Trial';
+            src: url('TAMaNoTum-Regular.woff2') format('woff2');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+
         body {
             font-family: 'Sarabun', sans-serif;
             margin: 0;
@@ -20,14 +29,7 @@
             line-height: 1.6;
             background-color: #f4f4f4;
         }
-/* โหลดฟอนต์ TA MaNoTum ตัวทดลองใช้ (หากไว้ในโฟลเดอร์ fonts/ ให้เปลี่ยนเป็น url('fonts/TA-MaNoTum-Regular.woff2')) */
-        @font-face {
-            font-family: 'TA MaNoTum Trial';
-            src: url('TA-MaNoTum-Regular.woff2') format('woff2'),
-            font-weight: 400;
-            font-style: normal;
-            font-display: swap;
-        }
+
         header { background-color: #111; color: #fff; padding: 20px 0; position: sticky; top: 0; z-index: 100; }
         nav { display: flex; justify-content: center; gap: 30px; }
         nav a { color: #fff; text-decoration: none; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
@@ -51,20 +53,45 @@
             display: block;
         }
 
-      .sample-box .sample-text {
+        /* กล่องตัวอย่างและพิมพ์ทดสอบฟอนต์ TA MaNoTum */
+        .sample-box {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-left: 4px solid #111;
+            border-radius: 6px;
+            padding: 15px 20px;
+            margin: 20px 0 10px 0;
+        }
+        .sample-box .sample-label {
+            font-size: 0.88em;
+            color: #666;
+            margin-bottom: 6px;
+            display: block;
+        }
+        .sample-box .sample-text {
             font-family: 'TA MaNoTum Trial', 'Sarabun', sans-serif;
-            font-size: 1.85em;       /* ขยายจาก 1.35em ให้เห็นการวางสระและวรรณยุกต์ชัดขึ้น */
-            font-weight: 400;        /* ปรับจาก 500 เป็น 400 ให้ตรงกับไฟล์ Regular */
+            font-size: 1.85em;
+            font-weight: 400;
             font-style: normal;
-            font-synthesis: none;    /* ป้องกันเบราว์เซอร์จำลองตัวหนา/เอียง */
-            line-height: 1.8;        /* เผื่อช่องไฟแนวตั้งสำหรับสระซ้อน 3 ชั้น */
+            font-synthesis: none;
+            line-height: 1.8;
             font-feature-settings: "ccmp" 1, "liga" 1, "mark" 1, "mkmk" 1, "kern" 1;
             color: #111;
             margin: 0;
-          <div class="sample-box">
-                <span class="sample-label">ตัวอย่างคำทดสอบการจัดวางสระและวรรณยุกต์ภาษาไทย (คลิกที่ข้อความเพื่อพิมพ์ทดสอบเพิ่มเติมได้)</span>
-                <p class="sample-text" contenteditable="true" spellcheck="false">พันธุ์ไทย สุทธิ์ บริสุทธิ์ สิทธิ์ ป๋า จ๋า ฟุ้ง กุ้ง ปิ๊ น้ำ ฐุ ญุ</p>
-            </div>
+            padding: 6px 8px;
+            border-radius: 4px;
+            border: 1px solid transparent;
+            outline: none;
+            cursor: text;
+            transition: background-color 0.15s ease, border-color 0.15s ease;
+        }
+        .sample-box .sample-text:hover {
+            background-color: #fafafa;
+            border-color: #e5e5e5;
+        }
+        .sample-box .sample-text:focus {
+            background-color: #fafafa;
+            border-color: #bbb;
         }
 
         /* ส่วน License เฉพาะฟอนต์ */
@@ -246,8 +273,8 @@
             <p><b>ใช้งานได้อเนกประสงค์ (Versatile Use):</b> ลงตัวทั้งงานโปสเตอร์, โลโก้, แพ็กเกจจิ้ง, งานสื่อโซเชียลมีเดีย, งาน UI/UX, ไปจนถึงงานสไตล์ Editorial และ Branding</p>
 
             <div class="sample-box">
-                <span class="sample-label">ตัวอย่างคำทดสอบการจัดวางสระและวรรณยุกต์ภาษาไทย</span>
-                <p class="sample-text">พันธุ์ไทย สุทธิ์ บริสุทธิ์ สิทธิ์ ป๋า จ๋า ฟุ้ง กุ้ง ปิ๊ น้ำ ฐุ ญุ</p>
+                <span class="sample-label">ตัวอย่างคำทดสอบการจัดวางสระและวรรณยุกต์ภาษาไทย (คลิกที่ข้อความเพื่อพิมพ์ทดสอบเพิ่มเติมได้)</span>
+                <p class="sample-text" contenteditable="true" spellcheck="false">พันธุ์ไทย สุทธิ์ บริสุทธิ์ สิทธิ์ ป๋า จ๋า ฟุ้ง กุ้ง ปิ๊ น้ำ ฐุ ญุ</p>
             </div>
         </div>
 
